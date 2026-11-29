@@ -5,15 +5,14 @@
 ‎  
 ‎ 
 ‎
-
-
-
-
 </a> <img src="https://files.catbox.moe/hnrqzv.png" width="300"/></img></a>
-
-rmking ok??
-
+  
+‎ 
+‎  
+‎ 
 ‎
+<a href="https://pronouns.cc/@seasick" target="_blank">prns.cc</a>
+<a href="https://rentry.co/22doc" target="_blank">matching</a>
 
 ‎
 ‎
