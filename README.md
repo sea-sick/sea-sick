@@ -11,10 +11,7 @@
 ‎  
 ‎ 
 ‎
-<a href="https://pronouns.cc/@seasick" target="_blank">prns.cc</a>
-<a href="https://rentry.co/22doc" target="_blank">matching</a>
-
-‎
+<a href="https://pronouns.cc/@seasick" target="_blank">prns.cc</a>‎‎ ‎ ‎ ‎‎ ‎ ‎<a href="https://rentry.co/22doc" target="_blank">matching</a>‎‎ ‎ ‎ ‎‎ ‎ ‎<a href="https://www.last.fm/user/shmeebz" target="_blank">lastfm</a>‎
 ‎
 ‎
 ‎ ‎ ‎
