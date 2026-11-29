@@ -1,5 +1,5 @@
  <div align="center">
-   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=14&duration=2000&pause=500&color=A5B4B2&center=true&vCenter=true&width=435&lines=i'm+in+your+blood+and+i'm+in+your+bones" alt="Typing SVG" /></a>
+   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&duration=1800&pause=600&color=F6CADA&center=true&vCenter=true&width=435&lines=kick+me+down+and+i+will+kick+you+too;isn't+that+what+we're+supposed+to+do%3F" alt="Typing SVG" /></a>
   
 ‎ 
 ‎  
