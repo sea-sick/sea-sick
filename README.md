@@ -29,9 +29,13 @@
 ‎ ‎
 
 ‎ ‎ ‎ ‎ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-
-
-‎
+<details> <summary>⠀⠀⠀⠀⠀ᐡ > ﻌ < ᐡ ⠀⠀𓄧⠀⠀⠀</summary>
+⠀⠀⠀⠀
+⠀⠀⠀⠀
+ ‎</a> <a href=https://seasick.atabook.org>新book</a>‎‎⠀⠀⠀</a> <a href=https://rentry.co/22doc>matching</a>‎‎⠀⠀⠀‎</a> <a href=https://listography.com/seasick>list</a>⠀⠀⠀</a> <a href=https://www.last.fm/user/shmeebz>lastfm</a>
+ ⠀⠀⠀⠀⠀
+ ⠀⠀⠀⠀⠀
+</details>
 
 ‎
 ‎
