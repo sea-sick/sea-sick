@@ -1,11 +1,11 @@
  <div align="center">
-   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Zeyada&duration=1800&pause=600&color=F6CADA&center=true&vCenter=true&width=435&lines=kick+me+down+and+i+will+kick+you+too;isn't+that+what+we're+supposed+to+do%3F" alt="Typing SVG" /></a>
+   <a href="https://git.io/typing-svg">
   
 ‎ 
 ‎  
 ‎ 
 ‎
-</a> <img src="https://files.catbox.moe/hnrqzv.png" width="300"/></img></a>
+wait im remaking ok
   
 ‎ 
 ‎  
