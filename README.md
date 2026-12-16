@@ -4,9 +4,7 @@
 ‎ 
 ‎  
 ‎    
-  
-‎ 
-‎  
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Mountains+of+Christmas&size=14&duration=800&pause=800&color=A4D5D9&center=true&vCenter=true&width=435&lines=I+need+a+hit%2C+baby%2C+give+me+it;You're+dangerous%2C+I'm+loving+it" alt="Typing SVG" /></a> 
 ‎ 
 ‎   
   
